@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+html,
+body,
+#root{
+    width:100%;
+    min-height:100%;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    margin:0;
+    overflow-x:hidden;
+    background:#050816;
+    color:white;
+    font-family:
+        Inter,
+        system-ui,
+        sans-serif;
+    -webkit-font-smoothing:antialiased;
+}
+
+*{
+    box-sizing:border-box;
+}
+
+::selection{
+    background:#ec4899;
+    color:white;
+}
+
+@keyframes floatHeart {
+  0%,100%{
+    transform:translateY(0);
+  }
+
+  50%{
+    transform:translateY(-8px);
+  }
+}
+
+.floating-heart{
+  animation:floatHeart 3s ease-in-out infinite;
+}
+
+@keyframes heartbeat {
+  0% {
+    transform: scale(1);
+  }
+
+  15% {
+    transform: scale(1.12);
+  }
+
+  30% {
+    transform: scale(1);
+  }
+
+  45% {
+    transform: scale(1.12);
+  }
+
+  60% {
+    transform: scale(1);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+.heartbeat {
+  animation: heartbeat 2s ease-in-out infinite;
+  display: inline-block;
+  filter: drop-shadow(0 0 12px rgba(244, 114, 182, 0.6));
+}
