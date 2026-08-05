@@ -3,6 +3,7 @@ import LoveLetter from "./components/LoveLetter";
 import MemoryGallery from "./components/MemoryGallery";
 import Reasons from "./components/Reasons";
 import Finale from "./components/Finale";
+import AnimatedBackground from "./components/AnimatedBackground";
 import useLenis from "./hooks/useLenis";
 
 export default function App() {
@@ -10,21 +11,22 @@ export default function App() {
   useLenis();
 
   return (
+    <>
+      <AnimatedBackground />
 
-    <main className="story-container">
+      <main className="story-container">
 
-      <Hero />
+        <Hero />
 
-      <LoveLetter />
+        <LoveLetter />
 
-      <MemoryGallery />
+        <MemoryGallery />
 
-      <Reasons />
+        <Reasons />
 
-      <Finale />
+        <Finale />
 
-    </main>
-
+      </main>
+    </>
   );
-
 }

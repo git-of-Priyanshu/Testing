@@ -1,23 +1,24 @@
 import { motion } from "framer-motion";
 import { FaHeart } from "react-icons/fa";
-import FloatingStars from "./FloatingStars";
+/*import FloatingStars from "./FloatingStars";*/
 export default function LoveLetter() {
   return (
     <section
 
     
       id="letter"
-      className="story-section relative flex items-center justify-center overflow-hidden bg-[#050816] px-6"
+      className="story-section relative flex items-center justify-center overflow-hidden bg-transparent px-6"
     >
 
-        <FloatingStars />
+        {/* <FloatingStars /> */}
         <div className="absolute -left-24 top-10 h-64 w-64 rounded-full bg-pink-500/15 blur-[120px]" />
 
     <div className="absolute bottom-0 right-0 h-72 w-72 rounded-full bg-purple-500/15 blur-[140px]" />
       {/* Background glow */}
-      <div className="absolute -left-24 top-10 h-64 w-64 rounded-full bg-pink-500/15 blur-[120px]" />
-      <div className="absolute bottom-0 right-0 h-72 w-72 rounded-full bg-purple-500/15 blur-[140px]" />
+      {/*<div className="absolute left-1/2 top-10 h-80 w-80 -translate-x-1/2 rounded-full bg-pink-500/20 blur-[130px]" />
 
+      <div className="absolute bottom-0 right-0 h-72 w-72 rounded-full bg-purple-500/20 blur-[120px]" />
+      */}
       {/* Decorative line */}
       <motion.div
         initial={{ scaleX: 0 }}

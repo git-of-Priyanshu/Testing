@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import FloatingStars from "./FloatingStars";
+/*import FloatingStars from "./FloatingStars";*/
 
 const reasons = [
   "Because your smile brightens my darkest days. ❤️",
@@ -40,14 +40,14 @@ export default function Reasons() {
   return (
     <section className="story-section relative flex min-h-screen items-center justify-center overflow-hidden px-6">
 
-      <FloatingStars />
+      {/* <FloatingStars /> */}
 
       {/* Aurora */}
 
-      <div className="absolute left-0 top-0 h-72 w-72 rounded-full bg-pink-500/15 blur-[120px]" />
+      {/*<div className="absolute left-1/2 top-10 h-80 w-80 -translate-x-1/2 rounded-full bg-pink-500/20 blur-[130px]" />
 
-      <div className="absolute bottom-0 right-0 h-72 w-72 rounded-full bg-purple-500/15 blur-[120px]" />
-
+      <div className="absolute bottom-0 right-0 h-72 w-72 rounded-full bg-purple-500/20 blur-[120px]" />
+      */}
       <motion.div
 
         initial={{ opacity: 0, y: 40 }}

@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { motion } from "framer-motion";
 import confetti from "canvas-confetti";
-import FloatingStars from "./FloatingStars";
+/*import FloatingStars from "./FloatingStars";*/
 
 export default function Finale() {
 
@@ -50,14 +50,14 @@ export default function Finale() {
 
     <section className="story-section relative flex min-h-screen items-center justify-center overflow-hidden px-6">
 
-      <FloatingStars />
+      {/* <FloatingStars /> */}
 
       {/* Aurora */}
 
-      <div className="absolute left-1/2 top-10 h-80 w-80 -translate-x-1/2 rounded-full bg-pink-500/20 blur-[130px]" />
+      {/*<div className="absolute left-1/2 top-10 h-80 w-80 -translate-x-1/2 rounded-full bg-pink-500/20 blur-[130px]" />
 
       <div className="absolute bottom-0 right-0 h-72 w-72 rounded-full bg-purple-500/20 blur-[120px]" />
-
+      */}
       <motion.div
 
         initial={{

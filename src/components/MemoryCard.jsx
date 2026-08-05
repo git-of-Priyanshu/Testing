@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
-import FloatingStars from "./FloatingStars";
-
+/*import FloatingStars from "./FloatingStars";*/
+import OptimizedImage from "./OptimizedImage";
 export default function MemoryCard({
   image,
   title,
@@ -9,16 +9,16 @@ export default function MemoryCard({
   total,
 }) {
   return (
-    <section className="story-section relative flex min-h-screen items-center justify-center overflow-hidden bg-[#050816] px-6">
+    <section className="story-section relative flex min-h-screen items-center justify-center overflow-hidden bg-transparent px-6">
 
       {/* Background */}
-      <FloatingStars />
+      {/* <FloatingStars /> */}
 
       {/* Aurora */}
-      <div className="absolute -top-24 left-1/2 h-72 w-72 -translate-x-1/2 rounded-full bg-pink-500/15 blur-[120px]" />
+      {/*<div className="absolute left-1/2 top-10 h-80 w-80 -translate-x-1/2 rounded-full bg-pink-500/20 blur-[130px]" />
 
-      <div className="absolute bottom-0 right-0 h-64 w-64 rounded-full bg-purple-500/15 blur-[140px]" />
-
+      <div className="absolute bottom-0 right-0 h-72 w-72 rounded-full bg-purple-500/20 blur-[120px]" />
+      */}
       {/* Card */}
 
       <motion.div
@@ -54,12 +54,20 @@ export default function MemoryCard({
           transition={{
             duration: 1,
           }}
-          className="overflow-hidden rounded-[28px] border border-white/10 bg-white/5 backdrop-blur-xl shadow-[0_30px_80px_rgba(0,0,0,.45)]"
+          className="
+          overflow-hidden
+          rounded-[30px]
+          border
+        border-white/10
+        bg-white/5
+          shadow-xl
+          " 
         >
-          <img
+          <OptimizedImage
             src={image}
             alt={title}
-            className="h-[420px] w-full object-cover"
+            priority={index===0}
+            className="aspect-[3/4] w-full rounded-[30px]"
           />
         </motion.div>
 
